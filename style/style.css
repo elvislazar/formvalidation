@@ -1,0 +1,315 @@
+body {
+  font-family: Merriweather;
+}
+.main-content {
+  padding-bottom: 60px; /* Matches footer height */
+}
+.nav-link {
+  color: rgb(239, 244, 244);
+  font-size: large;
+  font-weight: bold;
+  padding-top: 12px;
+  border: #ffffff;
+}
+.nav-link.active {
+  color: rgb(25, 4, 69) !important; /* Replace with your desired color */
+}
+.nav-link:hover {
+  /* background-color: rgb(35, 215, 228); */
+  background: radial-gradient(#614385,#8e80c0);
+  color: #140327;
+  border-radius: 4px;
+  border-color: rgb(57, 5, 108);
+}
+/* .dropdown-options a:hover {
+  background: radial-gradient(circle, #55d332, #050207);
+  color: #ffffff;
+} */
+.logo {
+  margin-left: 15px;
+  height: 42px;
+  width: 42px;
+}
+.nav-pageheading {
+  position: absolute;
+  left: 80px; /* Adjust the value as needed */
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ffffff;
+  /* font-family: ; */
+  padding-top: 8px;
+}
+
+.navbar {
+  position: relative;
+}
+.bg-img {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  z-index: -1;
+}
+
+/* .crs-img {
+  height: 620px;
+  width: 100%;
+  object-fit: cover;
+} */
+form.login {
+  border-radius: 10px;
+}
+.login-container {
+  margin-top: 50px;
+  margin-right: 50px;
+  margin-left: 50px;
+  /* height: 1200px; */
+  /* margin-bottom: 80%; */
+  /* padding-bottom: 1%; */
+  /* height: 400px;
+   */
+  /* border: 2px solid green; */
+}
+.login {
+  background-color: rgb(255, 255, 255);
+  padding: 5%;
+  text-decoration: none;
+}
+.quote {
+  color: azure;
+  font-weight: bold;
+  font-size: xx-large;
+  font-family: "Courier New", Courier, monospace;
+}
+.login-password {
+  text-decoration: none;
+}
+body {
+/*background: linear-gradient(to left, #108dc7, #ef8e38);*/
+ background: linear-gradient(to left, #614385, #516395);
+
+}
+.login-pagechange {
+  text-decoration: none;
+}
+.login-btn {
+  border-radius: 8px;
+  border-color: rgb(28, 5, 159);
+  display: flex; /* Use Flexbox for alignment */
+  align-items: center; /* Align items vertically */
+  justify-content: center; /* Center content horizontally */
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.login-btn svg {
+  width: 1rem; /* Adjust icon size */
+  height: 1rem;
+  flex-shrink: 0; /* Prevent the icon from shrinking */
+}
+.login-btn:hover {
+  background: radial-gradient(circle,#614385,#8e80c0);
+  /* background-color: blue; */
+  color: azure;
+  transform: scale(1.01);
+}
+.contact-form {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+footer {
+  position: static;
+  bottom: 0;
+  width: 100%;
+}
+.footer-item a {
+  text-decoration: none;
+  color: azure;
+}
+/* home page */
+@keyframes hoverAnimation {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.01);
+  }
+  100% {
+    transform: scale(1.03);
+  }
+}
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-300px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+.left-right {
+  animation-name: slideInLeft;
+  animation-duration: 1.5s;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: none;
+
+  /* transform: translateX(-150px); */
+}
+@keyframes slideInRight {
+  from {
+    transform: translateX(300px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+.right-left {
+  animation-name: slideInRight;
+  animation-duration: 1.8s;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: none;
+
+  /* transform: translateX(-150px); */
+}
+@keyframes slideToTop {
+  from {
+    transform: translateY(300px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.bottom-top {
+  animation-name: slideToTop;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: none;
+
+  /* transform: translateX(-150px); */
+}
+@keyframes slideToTop {
+  from {
+    transform: translateY(300px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.bottom-top-2 {
+  animation-name: slideToTop;
+  animation-duration: 2.4s;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: none;
+
+  /* transform: translateX(-150px); */
+}
+.crs-home {
+  padding: 10px 50px 20px 50px;
+  margin: 10px 100px 20px 100px;
+}
+.crs-img {
+  height: 800px;
+  width: 90%;
+}
+@media (max-width: 767px) {
+  .crs-img {
+    height: 500px;
+    width: 100%;
+  }
+  .crs-home {
+    padding: 10px 10px 20px 10px;
+    margin: 10px 10px 20px 10px;
+  }
+}
+.bottom-top-2 a {
+  text-decoration: none;
+  color: aliceblue;
+}
+.cards-btn {
+  border-radius: 8px;
+  border-width: 2px;
+  border-color: rgb(77, 17, 161);
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+.cards-btn:hover {
+  background: radial-gradient(circle, #4e4376, #2b5876);
+  /* background-color: blue; */
+  color: azure;
+  transform: scale(1.01);
+}
+.cards-gallery-anim {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform: scale(1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cards-gallery-anim:hover {
+  transform: scale(1.05); /* Slightly enlarge the card */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); /* Increase shadow */
+}
+
+/* art */
+.art-bg {
+  background:#8e80c0;
+}
+.art-border {
+  border-color: #4e4376;
+  border: 2px dotted;
+}
+.gal-img {
+  width: 225px;
+  height: 225px;
+  object-fit: cover; 
+}
+
+.crs-home {
+  width: 75%; 
+  max-width: 900px; 
+  margin: 0 auto; 
+  display: block; 
+}
+
+.bottom-top-2 {
+  text-align: center; 
+}
+.crs-img {
+  display: block; 
+  width: 100%; 
+  height: auto; 
+}
+.cover img{
+  min-width: 200px;
+  min-height: 450px;
+}
+form label{
+  text-align: left !important;
+  display: block;
+
+}
