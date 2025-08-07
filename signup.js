@@ -31,7 +31,7 @@ function regExVal() {
   let RegExp =
     /^([a-zA-z0-9.-]+)@([a-zA-z0-9\-]+)\.([a-z]{2,3})(\.[a-z]{2,3})?$/;
   if (RegExp.test(em.value)) {
-    err1.innerText = "email is valid";
+    err1.innerText ="";
     em.style.border = "2px solid black";
     err1.style.color="black";
     return true;
@@ -48,7 +48,7 @@ function number() {
   let RegExp =
     /^([0-9]{10})|([0-9]{3}(-[0-9]{3}-[0-9]{4})|(\.[0-9]{3}\.[0-9]{4})|( [0-9]{3} [0-9]{4}))$/;
   if (RegExp.test(no.value)) {
-    err2.innerText = "Number is valid";
+    err2.innerText = "";
     no.style.border = "1px solid black";
     err2.style.color="black";
     return true;

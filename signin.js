@@ -8,7 +8,7 @@ var err2 = document.getElementById("err2");
 function regExVal() {
   let RegExp = /^([a-zA-Z0-9._-]+)@([a-zA-Z0-9\-]+)\.([a-z]{2,3})(\.[a-z]{2,3})?$/;
   if (RegExp.test(em.value)) {
-    err1.innerText = "Email is valid";
+    err1.innerText = "";
     em.style.border = "2px solid black";
     err1.style.color = "black";
     return true;
